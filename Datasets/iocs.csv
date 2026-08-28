@@ -1,0 +1,4 @@
+type,value,severity,description
+IP,192.0.2.1,High,Known malicious IP
+Domain,bad.example.com,Medium,Phishing domain
+URL,http://mal.example/payload,High,Malware delivery URL

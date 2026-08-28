@@ -1,0 +1,3 @@
+email,password_hash,breach_source,breach_date
+user@example.com,hashedpw,BreachDB,2023-05-01
+alice@corp.com,hashedpw2,ForumLeak,2024-01-15

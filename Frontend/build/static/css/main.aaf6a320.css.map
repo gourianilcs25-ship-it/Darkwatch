@@ -1,0 +1,1 @@
+{"version":3,"file":"static/css/main.684ef8fb.css","mappings":"AAAA,cAAc,CACd,oBAAoB,CACpB,mBAAmB,CAEnB,KAAO,gCAAkC","sources":["index.css"],"sourcesContent":["@tailwind base;\r\n@tailwind components;\r\n@tailwind utilities;\r\n\r\nbody { @apply bg-gray-900 text-gray-100; }\r\n"],"names":[],"sourceRoot":""}

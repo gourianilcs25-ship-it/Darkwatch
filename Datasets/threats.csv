@@ -1,0 +1,3 @@
+title,category,severity,source,timestamp
+"Leaked credentials dump on forum",Credentials,High,Forum A,2023-05-01T12:00:00
+"Malicious domain discovered",Domain,Medium,Crawler,2024-02-10T08:30:00
